@@ -12,6 +12,37 @@
 
 greenhouse:
 
+  - name: Celonis
+    slug: celonis
+    tier: "2"
+    domain: software technology
+    # India openings verified using the employer job-board API
+
+  - name: SingleStore
+    slug: singlestore
+    tier: "2"
+    domain: software technology
+    # India openings verified using the employer job-board API
+
+  - name: Skild AI
+    slug: skildai-careers
+    tier: "2"
+    domain: software technology
+    # India openings verified using the employer job-board API
+
+  - name: Conviva
+    slug: conviva
+    tier: "2"
+    domain: software technology
+    # India openings verified using the employer job-board API
+
+  - name: Galaxy
+    slug: galaxydigitalservices
+    tier: "2"
+    domain: software technology
+    # India openings verified using the employer job-board API
+
+
   # ── Tier 1 / HFT / Core Tech ───────────────────────────────────────────────
   - name: Graviton Research Capital
     slug: gravitonresearchcapital
@@ -568,6 +599,13 @@ greenhouse:
 
 lever:
 
+  - name: ShyftLabs
+    slug: shyftlabs
+    tier: "2"
+    domain: software technology
+    # India openings verified using the employer job-board API
+
+
   # ── Tier 1 ─────────────────────────────────────────────────────────────────
   - name: ION Group
     slug: ion
@@ -998,6 +1036,37 @@ lever:
     hq: Mumbai
 
 ashby:
+
+  - name: Bolna AI
+    slug: bolna
+    tier: "2"
+    domain: software technology
+    # India openings verified using the employer job-board API
+
+  - name: Commure
+    slug: commure
+    tier: "2"
+    domain: software technology
+    # India openings verified using the employer job-board API
+
+  - name: Parspec
+    slug: parspec
+    tier: "2"
+    domain: software technology
+    # India openings verified using the employer job-board API
+
+  - name: Sardine
+    slug: sardine
+    tier: "2"
+    domain: software technology
+    # India openings verified using the employer job-board API
+
+  - name: CUBE
+    slug: CUBE
+    tier: "2"
+    domain: software technology
+    # India openings verified using the employer job-board API
+
 
   # ── AI / Deep Tech ─────────────────────────────────────────────────────────
   - name: AiPrise

@@ -34,3 +34,6 @@ jobs:
           node --check scripts/doctor.mjs && echo 'doctor.mjs syntax ok'
           node --check scripts/daily-job-digest.mjs && echo 'daily-job-digest.mjs syntax ok'
           node --check scripts/watch-2027-sde.mjs && echo 'watch-2027-sde.mjs syntax ok'
+
+      - name: Test daily digest eligibility and live-inventory rules
+        run: node --test scripts/daily-job-digest.test.mjs
